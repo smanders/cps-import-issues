@@ -1,0 +1,7 @@
+name: wfrtBuild
+on: push
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "build on ${{ github.ref_name }}"
